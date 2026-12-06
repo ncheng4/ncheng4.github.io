@@ -5,32 +5,46 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
+{% for category in site.publication_category %}
+  {% assign title_shown = false %}
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    {% if post.category != category[0] %}
+      {% continue %}
+    {% endif %}
+
+    {% unless title_shown %}
+      <h2>{{ category[1].title }}</h2>
+      <hr />
+      {% assign title_shown = true %}
+    {% endunless %}
+
+    <div class="list__item">
+      <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+        <h3 class="archive__item-title" itemprop="headline">
+          {% if post.paperurl %}
+            <a href="{{ post.paperurl }}">{{ post.title }}</a>
+          {% else %}
+            <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+          {% endif %}
+        </h3>
+
+        {% if post.authors %}
+          <div>{{ post.authors | markdownify }}</div>
+        {% endif %}
+
+        <p>
+          <i>{{ post.venue }}</i>{% if post.status %}, {{ post.status }}{% endif %},
+          {{ post.date | date: "%Y" }}.
+          {% if post.paperurl %}<a href="{{ post.paperurl }}">[paper]</a>{% endif %}
+          {% if post.codeurl %}<a href="{{ post.codeurl }}">[code]</a>{% endif %}
+        </p>
+
+        {% if post.excerpt %}
+          <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
+        {% endif %}
+      </article>
+    </div>
   {% endfor %}
-{% endif %}
-
-
-
+{% endfor %}
