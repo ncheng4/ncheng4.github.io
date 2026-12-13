@@ -1,0 +1,22 @@
+{% assign paper = include.publication %}
+{% assign highlight_author = paper.highlight_author | default: site.author.name %}
+<div class="publication">
+  <p>
+    <strong>{{ paper.title | escape }}</strong><br>
+    <span class="publication__authors">
+      {%- for author in paper.authors -%}
+        {%- if author == highlight_author -%}
+          <strong>{{ author | escape }}</strong>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </span><br>
+    <em>{{ paper.publication | escape }}</em>{% if paper.publication_details %}, {{ paper.publication_details | escape }}{% endif %} ({{ paper.year }}).{% if paper.note %} {{ paper.note | escape }}{% endif %}<br>
+    {% if paper.summary %}
+      {{ paper.summary | escape }}<br>
+    {% endif %}
+    <a href="{{ paper.paper_url | escape }}">Paper</a>{% if paper.code_url and paper.code_url != empty %} &middot; <a href="{{ paper.code_url | escape }}">Code</a>{% endif %}
+  </p>
+</div>
