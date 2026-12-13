@@ -8,8 +8,45 @@
   year: 2025
   publication: "arXiv:2509.19490"
   note: "In revision at J. R. Stat. Soc. B."
-  paper_url: "#"
-  code_url: "#"
+  paper_url: "https://arxiv.org/abs/2509.19490"
+  code_url: "https://github.com/ncheng4/chiseling_public"
+
+- title: "Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects"
+  authors:
+    - Konrad J. Karczewski
+    - Rahul Gupta
+    - Masahiro Kanai
+    - Wenhan Lu
+    - Kristin Tsuo
+    - Ying Wang
+    - Raymond K. Walters
+    - Patrick Turley
+    - Shawneequa Callier
+    - Nirav N. Shah
+    - Nikolas Baya
+    - Duncan S. Palmer
+    - Jacqueline I. Goldstein
+    - Gopal Sarma
+    - Matthew Solomonson
+    - Nathan Cheng
+    - Sam Bryant
+    - Claire Churchhouse
+    - Caroline M. Cusick
+    - Timothy Poterba
+    - John Compitello
+    - Daniel King
+    - Wei Zhou
+    - Cotton Seed
+    - Hilary K. Finucane
+    - Mark J. Daly
+    - Benjamin M. Neale
+    - Elizabeth G. Atkinson
+    - Alicia R. Martin
+  year: 2025
+  publication: "Nature Genetics"
+  publication_details: "57, 2408–2417"
+  paper_url: "https://doi.org/10.1038/s41588-025-02335-7"
+  code_url: "https://github.com/atgu/ukbb_pan_ancestry"
 
 - title: "Convergence of coronary artery disease genes onto endothelial cell programs"
   authors:
@@ -43,7 +80,8 @@
   year: 2024
   publication: "Nature"
   publication_details: "626, 799–807"
-  paper_url: "#"
+  paper_url: "https://doi.org/10.1038/s41586-024-07022-x"
+  code_url: "https://github.com/EngreitzLab/cNMF_pipeline"
 
 - title: "Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases"
   authors:
@@ -78,7 +116,8 @@
   year: 2023
   publication: "Nature Genetics"
   publication_details: "55, 1267–1276"
-  paper_url: "#"
+  paper_url: "https://doi.org/10.1038/s41588-023-01443-6"
+  code_url: "https://github.com/FinucaneLab/pops"
 
 - title: "Leveraging supervised learning for functionally informed fine-mapping of cis-eQTLs identifies an additional 20,913 putative causal eQTLs"
   authors:
@@ -99,7 +138,8 @@
   year: 2021
   publication: "Nature Communications"
   publication_details: "12, 3394"
-  paper_url: "#"
+  paper_url: "https://doi.org/10.1038/s41467-021-23134-8"
+  code_url: "https://github.com/FinucaneLab/Expression_Modifier_Score"
 
 - title: "Sparsifying the Operators of Fast Matrix Multiplication Algorithms"
   authors:
@@ -111,4 +151,4 @@
   year: 2020
   publication: "arXiv:2008.03759"
   note: "Authors listed alphabetically."
-  paper_url: "#"
+  paper_url: "https://arxiv.org/abs/2008.03759"
