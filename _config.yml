@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Nathan Cheng"
 title_separator          : "-"
 name                     : &name "Nathan Cheng"
-description              : &description "Nathan Cheng - PhD student in Statistics at Harvard University"
+description              : &description "Nathan Cheng - PhD candidate in Statistics at Harvard University"
 url                      : https://ncheng4.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,10 +23,10 @@ repository               : "ncheng4/ncheng4.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "nathan-cheng.jpg"
   name             : "Nathan Cheng"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Student in Statistics"
+  bio              : "PhD Candidate in Statistics"
   location         :
   employer         :
   uri              : # URL

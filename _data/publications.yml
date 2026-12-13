@@ -1,31 +1,114 @@
-# Replace each "#" placeholder with the corresponding publication URL.
+# Replace paper_url with a DOI, publisher, or preprint URL.
+# Add code_url for a software repository when available.
 - title: "Chiseling: Powerful and Valid Subgroup Selection via Interactive Machine Learning"
-  authors: "Cheng, N., Spector, A., & Janson, L."
+  authors:
+    - Nathan Cheng
+    - Asher Spector
+    - Lucas Janson
   year: 2025
-  publication: "In revision at J. R. Stat. Soc. B."
+  publication: "arXiv:2509.19490"
+  note: "In revision at J. R. Stat. Soc. B."
   paper_url: "#"
-  code_url: "#" # Optional: remove this line when no reproducible software is available.
+  code_url: "#"
 
-- title: "Mapping the convergence of genes for coronary artery disease onto endothelial cell programs"
-  authors: "Schnitzler, G., [...], Cheng, N., et al."
+- title: "Convergence of coronary artery disease genes onto endothelial cell programs"
+  authors:
+    - Gavin R. Schnitzler
+    - Helen Kang
+    - Shi Fang
+    - Ramcharan S. Angom
+    - Vivian S. Lee-Kim
+    - X. Rosa Ma
+    - Ronghao Zhou
+    - Tony Zeng
+    - Katherine Guo
+    - Martin S. Taylor
+    - Shamsudheen K. Vellarikkal
+    - Aurelie E. Barry
+    - Oscar Sias-Garcia
+    - Alex Bloemendal
+    - Glen Munson
+    - Philine Guckelberger
+    - Tung H. Nguyen
+    - Drew T. Bergman
+    - Stephen Hinshaw
+    - Nathan Cheng
+    - Brian Cleary
+    - Krishna Aragam
+    - Eric S. Lander
+    - Hilary K. Finucane
+    - Debabrata Mukhopadhyay
+    - Rajat M. Gupta
+    - Jesse M. Engreitz
   year: 2024
-  publication: "Nature."
+  publication: "Nature"
+  publication_details: "626, 799–807"
   paper_url: "#"
 
 - title: "Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases"
-  authors: "Weeks, E., Ulirsch, J., Cheng, N., et al."
+  authors:
+    - Elle M. Weeks
+    - Jacob C. Ulirsch
+    - Nathan Y. Cheng
+    - Brian L. Trippe
+    - Rebecca S. Fine
+    - Jenkai Miao
+    - Tejal A. Patwardhan
+    - Masahiro Kanai
+    - Joseph Nasser
+    - Charles P. Fulco
+    - Katherine C. Tashman
+    - Francois Aguet
+    - Taibo Li
+    - Jose Ordovas-Montanes
+    - Christopher S. Smillie
+    - Moshe Biton
+    - Alex K. Shalek
+    - Ashwin N. Ananthakrishnan
+    - Ramnik J. Xavier
+    - Aviv Regev
+    - Rajat M. Gupta
+    - Kasper Lage
+    - Kristin G. Ardlie
+    - Joel N. Hirschhorn
+    - Eric S. Lander
+    - Jesse M. Engreitz
+    - Hilary K. Finucane
+  highlight_author: "Nathan Y. Cheng"
   year: 2023
-  publication: "Nat. Genet."
+  publication: "Nature Genetics"
+  publication_details: "55, 1267–1276"
   paper_url: "#"
 
 - title: "Leveraging supervised learning for functionally informed fine-mapping of cis-eQTLs identifies an additional 20,913 putative causal eQTLs"
-  authors: "Wang, Q., [...], Cheng, N., et al."
+  authors:
+    - Qingbo S. Wang
+    - David R. Kelley
+    - Jacob Ulirsch
+    - Masahiro Kanai
+    - Shuvom Sadhuka
+    - Ran Cui
+    - Carlos Albors
+    - Nathan Cheng
+    - Yukinori Okada
+    - The Biobank Japan Project
+    - Francois Aguet
+    - Kristin G. Ardlie
+    - Daniel G. MacArthur
+    - Hilary K. Finucane
   year: 2021
-  publication: "Nat. Commun."
+  publication: "Nature Communications"
+  publication_details: "12, 3394"
   paper_url: "#"
 
 - title: "Sparsifying the Operators of Fast Matrix Multiplication Algorithms"
-  authors: "Beniamini, G., Cheng, N., Holtz, O., Karstadt, E., Schwartz, O."
+  authors:
+    - Gal Beniamini
+    - Nathan Cheng
+    - Olga Holtz
+    - Elaye Karstadt
+    - Oded Schwartz
   year: 2020
-  publication: "arXiv. (Authors listed alphabetically.)"
+  publication: "arXiv:2008.03759"
+  note: "Authors listed alphabetically."
   paper_url: "#"
