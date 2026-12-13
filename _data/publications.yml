@@ -1,0 +1,31 @@
+# Replace each "#" placeholder with the corresponding publication URL.
+- title: "Chiseling: Powerful and Valid Subgroup Selection via Interactive Machine Learning"
+  authors: "Cheng, N., Spector, A., & Janson, L."
+  year: 2025
+  publication: "In revision at J. R. Stat. Soc. B."
+  paper_url: "#"
+  code_url: "#" # Optional: remove this line when no reproducible software is available.
+
+- title: "Mapping the convergence of genes for coronary artery disease onto endothelial cell programs"
+  authors: "Schnitzler, G., [...], Cheng, N., et al."
+  year: 2024
+  publication: "Nature."
+  paper_url: "#"
+
+- title: "Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases"
+  authors: "Weeks, E., Ulirsch, J., Cheng, N., et al."
+  year: 2023
+  publication: "Nat. Genet."
+  paper_url: "#"
+
+- title: "Leveraging supervised learning for functionally informed fine-mapping of cis-eQTLs identifies an additional 20,913 putative causal eQTLs"
+  authors: "Wang, Q., [...], Cheng, N., et al."
+  year: 2021
+  publication: "Nat. Commun."
+  paper_url: "#"
+
+- title: "Sparsifying the Operators of Fast Matrix Multiplication Algorithms"
+  authors: "Beniamini, G., Cheng, N., Holtz, O., Karstadt, E., Schwartz, O."
+  year: 2020
+  publication: "arXiv. (Authors listed alphabetically.)"
+  paper_url: "#"
