@@ -24,3 +24,8 @@ You can find more information in my [CV]({{ "/files/Nathan-Cheng-CV.pdf" | relat
 {% include publication.html publication=publication %}
 {% endunless %}
 {% endfor %}
+
+<nav aria-label="More pages">
+  <a class="btn btn--inverse" href="{{ '/talks/' | relative_url }}">Talks and Presentations</a>
+  <a class="btn btn--inverse" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+</nav>

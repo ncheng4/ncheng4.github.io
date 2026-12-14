@@ -2,7 +2,6 @@
 # Add code_url for software Nathan contributed to.
 - title: "Chiseling: Powerful and Valid Subgroup Selection via Interactive Machine Learning"
   current_research: true
-  summary: "Chiseling explores how to use machine learning to discover subgroups while preserving the validity of the statistical conclusions."
   authors:
     - Nathan Cheng
     - Asher Spector
@@ -12,6 +11,20 @@
   note: "In revision at J. R. Stat. Soc. B."
   paper_url: "https://arxiv.org/abs/2509.19490"
   code_url: "https://github.com/ncheng4/chiseling_public"
+
+- title: "Association of antecedent infection and acute level care with frailty in SLE"
+  authors:
+    - Natalya Surmachevska
+    - Julianne O'Connell
+    - Suzanne Krishfield
+    - Nathan Cheng
+    - Vasileios Kyttaris
+    - Sarah B. Lieber
+    - Devyani Misra
+  year: 2026
+  publication: "Seminars in Arthritis and Rheumatism"
+  publication_details: "82, 153129"
+  paper_url: "https://pubmed.ncbi.nlm.nih.gov/43179703/"
 
 - title: "Pan-UK Biobank genome-wide association analyses enhance discovery and resolution of ancestry-enriched effects"
   authors:
