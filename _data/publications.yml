@@ -12,6 +12,13 @@
   paper_url: "https://arxiv.org/abs/2509.19490"
   code_url: "https://github.com/ncheng4/chiseling_public"
 
+- title: "Sequential Ensembling for Data-Efficient Discovery and Inference"
+  current_research: true
+  authors:
+    - Nathan Cheng
+    - José Zubizarreta
+  note: "Work in progress."
+
 - title: "Association of antecedent infection and acute level care with frailty in SLE"
   authors:
     - Natalya Surmachevska
@@ -130,6 +137,15 @@
   publication: "Nature Genetics"
   publication_details: "55, 1267–1276"
   paper_url: "https://doi.org/10.1038/s41588-023-01443-6"
+
+- title: "Mapping the human genetic architecture of COVID-19"
+  authors:
+    - COVID-19 Host Genetics Initiative
+  consortium_member: "Nathan Cheng"
+  year: 2021
+  publication: "Nature"
+  publication_details: "600, 472–477"
+  paper_url: "https://doi.org/10.1038/s41586-021-03767-x"
 
 - title: "Leveraging supervised learning for functionally informed fine-mapping of cis-eQTLs identifies an additional 20,913 putative causal eQTLs"
   authors:
