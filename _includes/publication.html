@@ -21,6 +21,9 @@
     {% elsif paper.note %}
       <br><em>{{ paper.note | escape }}</em>
     {% endif %}
+    {% if paper.award %}
+      <br><em>({{ paper.award | escape }})</em>
+    {% endif %}
     {% if paper_url or code_url %}
       <br>
       {% if paper_url %}<a href="{{ paper_url | escape }}">Paper</a>{% endif %}
